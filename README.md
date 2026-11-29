@@ -1,2 +1,4 @@
 # FFmpDuo
-FFmpeg Port for iphone duo 
+Coming Soon... OwO >:)
+
+AdmAmmr & XellieX (They Dont Have Github Account) made this 
